@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faceenvoychaos.github.io/zAPRET-DiScord-yOUtUbe/sitemap.xml
